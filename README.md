@@ -234,9 +234,9 @@ All routes are mounted under `/api` and protected by Clerk authentication.
 - **Backend** – Deploy as a Node service (Render, Railway, Fly.io, Vercel Functions, etc.). Set every variable from `backend/.env.example` in the host's environment.
 - **Frontend** – Deploy the `frontend/dist/` output to any static host (Vercel, Netlify, Cloudflare Pages). Point `VITE_BASE_URL` at your deployed backend URL.
 
-## License
+## Credits
 
-This project is released under the [MIT License](./LICENSE).
+This project is a clone from GreatStack Youtube Channel for learning purpose
 
 ## Acknowledgements
 
